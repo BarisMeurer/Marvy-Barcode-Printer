@@ -71,7 +71,8 @@ api_version = "2026-10"
   query_filter = "product.status:'ACTIVE'"
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://marvy-barcode-printer.onrender.com/auth/callback",
+  "https://marvy-barcode-printer.onrender.com/auth/shopify/callback" ]
 
 [build]
 automatically_update_urls_on_dev = true
