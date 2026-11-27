@@ -1,7 +1,7 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "4cb82a7574d05cbca27aece4f6e6dff7"
-application_url = "https://example.com"
+application_url = "https://marvy-barcode-printer.onrender.com"
 embedded = true
 name = "Maervy Green Barcode Designer"
 
